@@ -8,3 +8,22 @@ Credentials for the PayPal sandbox:
 username: sb-qv0tc113158@personal.example.com
 <br/>
 password: w/.)qxEe
+
+
+## Local development
+
+Install the locked dependencies:
+
+    npm ci
+
+Start the development server:
+
+    npm start
+
+Create a production build:
+
+    npm run build
+
+This is a legacy React application. Its dependencies may
+require an older Node.js environment. Review dependency
+security before using it in production.
